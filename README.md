@@ -6,6 +6,13 @@
 업무 외 시간에는 AI 코딩 도구(Claude Code)를 활용하여 가족, 교회 공동체, 지인 사업에서 실제로 사용하는 앱과 자동화 도구를 직접 만들고 운영하고 있습니다.
 각 저장소는 사용자 데이터와 운영 키를 포함하고 있어 비공개로 관리합니다.
 
+### Work Domain
+
+- AUTOSAR Classic BSW integration (Infineon AURIX, TRAVEO, NXP S32K)
+- Hypervisor based SDV platform, Freedom From Interference
+- ISO 26262 Functional Safety, Fault Injection Test
+- Flash Bootloader, UDS, Automotive SPICE
+
 ### Side Projects (2026)
 
 | 프로젝트 | 내용 | 기술 |
@@ -20,10 +27,3 @@
 | YouTube 오디오 봇 | 오디오 추출, 악기 분리 후 Google Drive 업로드 | Python, Demucs, Telegram Bot API |
 | 여행 플래너 | 가족 여행 일정, 지도, 체크리스트 웹앱 | JavaScript, Firebase Hosting |
 | 냉장고 재료 관리 | 재료 사진 인식과 레시피 추천 | React, Gemini API |
-
-### Work Domain
-
-- AUTOSAR Classic BSW integration (Infineon AURIX, TRAVEO, NXP S32K)
-- Hypervisor based SDV platform, Freedom From Interference
-- ISO 26262 Functional Safety, Fault Injection Test
-- Flash Bootloader, UDS, Automotive SPICE
